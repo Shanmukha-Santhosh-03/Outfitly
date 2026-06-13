@@ -101,8 +101,5 @@ Outfitly/
 │
 ├── client/                 # React frontend
 ├── server/                 # Node.js backend
-├── ml_service/             # FastAPI ML services
-├── docs/                   # Documentation and UML diagrams
-├── assets/                 # Static resources
-├── tests/                  # Test cases
+├── ml_service/             # FastAPI ML services              
 └── README.md
