@@ -1,0 +1,97 @@
+VERSION 1
+
+1. User & Wardrobe Foundation
+User signup / login 
+Personal wardrobe per user
+Add clothing item
+Upload clothing image
+Auto-extract attributes (basic level)
+Manual edit & save
+
+2. Wardrobe Management
+View all items
+Filter by type, color, season
+Edit / delete items
+
+3. Intelligent Outfit Generation (Baseline)
+Top-bottom compatibility logic
+Simple ranking (color harmony + season match)
+
+4. Outfit Display
+Visual outfit cards
+Grouped clothing images
+Short description
+
+
+
+Mood based and occasion based outfit generation based on user input 
+
+Smart Purchasing tool where user uploads a image we check for duplicates or similar item and show how well the cloth fits into 
+the existing wardrobe and generating combinations with that cloth and our exitsing wardrobe 
+
+Travel Assistance where the user inputs the details of the trip then the outfit plan will be generated for each day and location 
+
+Wear rotation and count and donation feature implentation 
+
+
+important
+implement wear count, rotation, donation features
+implement feedback based functioning
+
+totally there are 3 places where we use outfit matching(btwn top and bottom) generate outfits in dashboard, 
+AI generator, build your look check what function is used for this matching and make all the 3 to use same function 
+so it will be easy to change and standardised
+
+color detection is not proper
+
+for some functionality (identify those some) and make a implementation like where the user uses it to 
+generate some outfits without these dress
+
+in wardrobe keep a functionality like if the user clicks on a cloth add a feature like generate outfits from this cloth
+and also a feature to remove the cloth from wardrobe 
+
+in the same above feature keep an option called select where the user may select some cloths and make the outfit generation from those
+or the user may remove the selected clothes from the wardrobe
+
+make the display cards proper 
+
+try using a different stable model instead of "gemini-3-flash-preview" because there are too many unsuccessful attemps where the model
+has high traffic and gets unavailable
+
+add on for smart purchase tool where the user can upload links of the dress they want to purchase
+
+keep it at last in each functionality make sure you do the implementation for outer wear and foot wear as well 
+
+https://app.roboflow.com/ocr-6ijad/new-ocr/annotate
+
+image and text embeddings for duplicates and similarity detection
+
+Dear student,
+
+The project idea you submitted for the Software Engineering Course has been provisionally accepted. Include at least four more additional functionalities from the list below besides those mentioned in your uploaded document, and then start working on the project requirement analysis and further development. 
+
+A few suggestions (enhanced functionalities):
+
+1. 3D/MR (Mixed Reality) Virtual Try-On and Fitting Room Integration: Utilizes a user-generated 3D body scan or standard measurements to create a high-fidelity digital avatar. The system then renders digital versions of the user's cataloged clothes onto the avatar in real-time, allowing them to "try on" outfits virtually with realistic physics and fit estimations before physically dressing.
+
+2. Advanced Computer Vision for Material and Condition Analysis: Employs deep learning on the uploaded clothing images to automatically detect specific material composition (e.g., silk, denim, wool blend) and assess the item's current condition (e.g., detecting fading, pilling, or minor tears). This data is then used to refine matching suggestions and inform care routines.
+
+3. Autonomous Outfit Styling Agent: A dedicated AI agent that learns the user's schedule, calendar events, weather forecast, and personal style history. It autonomously curates and pushes a "Ready-to-Wear" outfit suggestion to the user's lock screen or smart device each morning, complete with a backup option, minimizing daily decision-making effort.
+
+4. Quantum-Optimized Wardrobe Investment Prioritization: Employs advanced optimization algorithms (inspired by quantum annealing) to analyze the user's spending, usage rate, and style longevity of all clothing items. It then suggests the single most impactful item the user should acquire next to maximize the total number of new, high-value outfit combinations they can create with their existing wardrobe.
+
+5. Proactive Laundry Cycle Scheduling and Grouping: Based on the "Usage Tracking" feature and the "Material Analysis," the system automatically suggests the most energy-efficient laundry day and groups items into optimal loads (e.g., separating delicates, darks, and high-temperature washes) to preserve garment life and reduce utility consumption.
+
+6. AI-Driven Sentiment & Occasion-Based Style Matching: An advanced feature where the user inputs the "vibe" or desired sentiment for an event (e.g., "professional and authoritative," "relaxed and creative," "daring first date"). The AI then matches clothing items based on color psychology, silhouette, and past user-voted style history to achieve the specified mood.
+
+7. Virtual Style Consultations via Live AR Annotation: Allows the user to connect with a virtual stylist (human or advanced AI) who can use the MR/AR interface to draw annotations (e.g., suggesting a cuff, a belt placement, or a color correction) directly onto the user's live camera feed while they physically try on an outfit.
+
+8. Contextual Packing Assistant for Travel: The user enters a trip's destination, duration, and planned activities. The system uses the Outfit Rotation logic and Climate Suitability Check to auto-generate a lightweight packing list of essential, multi-use garments and pre-styled outfits that cover the entire itinerary without overpacking.
+
+9. Dynamic Outfit Trend and Style Gap Analyzer: An AI that analyzes current regional fashion trends (based on user-approved, aggregated trend data) and compares them to the user's existing catalog. It identifies "style gaps" (e.g., "You are missing a contemporary wide-leg trouser") and uses the Smart Purchase Compatibility Check to recommend a purchase that modernizes the wardrobe.
+
+10. Predictive Seasonal Donation and Purge Engine: Based on the Usage Tracking feature and user-defined "Last Worn" thresholds, the AI proactively identifies items that have not been used in 12-18 months, are duplicates, or are flagged as being in poor condition. It then offers a seamless process for donation (e.g., printing a charity drop-off slip or scheduling a pickup).
+
+I think 3,4,6,8 and 10 are doable
+
+11.
